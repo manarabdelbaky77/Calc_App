@@ -165,6 +165,7 @@ public class MainActivity extends AppCompatActivity {
         operatorPressed = false;
     }
 
+    
 
     private void calculateSquare() {
         if (!tvResult.getText().toString().isEmpty()) {
