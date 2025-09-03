@@ -165,6 +165,7 @@ public class MainActivity extends AppCompatActivity {
         operatorPressed = false;
     }
 
+
     private void calculateSquare() {
         if (!tvResult.getText().toString().isEmpty()) {
             result = Math.pow(Double.parseDouble(tvResult.getText().toString()), 2.0);
